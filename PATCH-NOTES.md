@@ -1,5 +1,8 @@
 # Closed Season: patch notes
 
+## 30 December 2026, 23:14
+- The strongbox is locked now. One guard in the camp carries its key in his pocket.
+
 ## 30 December 2026, 23:00
 - Wind: the recording itself repeated every 26 seconds. It is even now, and every gust comes from the game's own weather.
 - Lie down with Z and crawl on your forearms. Z again, C or Space gets you up. The fire mode is on B.
