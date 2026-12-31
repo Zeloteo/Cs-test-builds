@@ -1,5 +1,8 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 04:51
+- Hunting rifle: it comes up and goes down smoothly while loading, and the view stays with your hands.
+
 ## 31 December 2026, 04:37
 - KM-47: new reload in the same style: the curved magazine rocks in where you can see it, and the handle pull has weight.
 - Pistol: smoother reload, the gun comes up on an arc and the view follows the hands.
