@@ -1,5 +1,16 @@
 # Closed Season: patch notes
 
+## 30 December 2026, 17:19
+- Fixed: red text on the screen and the missing sky when going out in the first morning.
+- Wind no longer comes in an even beat.
+- Ordinary enemies no longer spot you from so far away.
+- You can climb steeper slopes.
+- Bullet holes and blood show on clothes, gear and skin, spread slowly and stay on the body. More blood mist at a hit.
+- Fallen bodies lie on the ground, touch themselves, and no joint bends further than a real one.
+- Arms stay down when you put a gun away while running, and looking down with empty hands looks natural.
+- The hills in the valley are smoother.
+- X-ray replay: close shots play as one live sequence, and switching between hits always starts before the bullet arrives.
+
 ## 30 December 2026, 13:44
 - Boxes, lockers, cupboards and rucksacks in the logging camp really open. What is inside is different every time. Mostly small things, seldom something great.
 - Everybody has an own locker in the hideout. Only you can open it, and what is in it stays yours, even when you die.
