@@ -1,5 +1,8 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 02:49
+- Carbine: completely new reload. The rifle swings up on an arc, you see the magazine go out and in, and the view moves along.
+
 ## 31 December 2026, 01:36
 - Real cartridges: you see which kind is in the magazine, in the open action and flying out. Orange tip = tracer, black = armor piercing, blue = subsonic.
 - Hunting rifle: he holds each cartridge between thumb and fingertips, brings it in from the side and presses it home. The clicks land with the hand.
