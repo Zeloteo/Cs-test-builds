@@ -11,15 +11,12 @@ A milsim extraction shooter with hunting aspects, by ZELO Studios. In developmen
 Windows may warn you, because the launcher is not signed yet: "More info", then "Run anyway".
 
 ## Latest build
-### 30 December 2026, 17:19
-- Fixed: red text on the screen and the missing sky when going out in the first morning.
-- Wind no longer comes in an even beat.
-- Ordinary enemies no longer spot you from so far away.
-- You can climb steeper slopes.
-- Bullet holes and blood show on clothes, gear and skin, spread slowly and stay on the body. More blood mist at a hit.
-- Fallen bodies lie on the ground, touch themselves, and no joint bends further than a real one.
-- Arms stay down when you put a gun away while running, and looking down with empty hands looks natural.
-- The hills in the valley are smoother.
-- X-ray replay: close shots play as one live sequence, and switching between hits always starts before the bullet arrives.
+### 30 December 2026, 23:00
+- Wind: the recording itself repeated every 26 seconds. It is even now, and every gust comes from the game's own weather.
+- Lie down with Z and crawl on your forearms. Z again, C or Space gets you up. The fire mode is on B.
+- Blood: open wounds, pools that grow under a body, blood on walls and trees. The setting "Blood and wounds" has Off, Normal and Full.
+- All sharp hills in the valley are round now, and marked footpaths with red cloth lead to every way out, also to the Cliff steps.
+- The left arm hangs relaxed under the rifle in the calm hold.
+- Loot is easy to spot: small dots mark what you can take nearby, a frame shows exactly what F opens or picks up. The dots can be switched off in the settings.
 
 [All patch notes](PATCH-NOTES.md)
