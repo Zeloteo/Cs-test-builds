@@ -1,5 +1,13 @@
 # Closed Season: patch notes
 
+## 30 December 2026, 23:00
+- Wind: the recording itself repeated every 26 seconds. It is even now, and every gust comes from the game's own weather.
+- Lie down with Z and crawl on your forearms. Z again, C or Space gets you up. The fire mode is on B.
+- Blood: open wounds, pools that grow under a body, blood on walls and trees. The setting "Blood and wounds" has Off, Normal and Full.
+- All sharp hills in the valley are round now, and marked footpaths with red cloth lead to every way out, also to the Cliff steps.
+- The left arm hangs relaxed under the rifle in the calm hold.
+- Loot is easy to spot: small dots mark what you can take nearby, a frame shows exactly what F opens or picks up. The dots can be switched off in the settings.
+
 ## 30 December 2026, 17:19
 - Fixed: red text on the screen and the missing sky when going out in the first morning.
 - Wind no longer comes in an even beat.
