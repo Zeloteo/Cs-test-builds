@@ -1,5 +1,10 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 01:36
+- Real cartridges: you see which kind is in the magazine, in the open action and flying out. Orange tip = tracer, black = armor piercing, blue = subsonic.
+- Hunting rifle: he holds each cartridge between thumb and fingertips, brings it in from the side and presses it home. The clicks land with the hand.
+- Zeroing: Page Up and Page Down set your sights for a longer or shorter distance. Rifles 50 to 400 m, pistol 25 to 100 m. Your choice is kept.
+
 ## 31 December 2026, 00:44
 - Hands stay on the gun: the left hand no longer slides or jumps along the handguard.
 - Reloads for the carbine, KM-47 and pistol are snappier: quick moves, short still moments, clear clicks.
