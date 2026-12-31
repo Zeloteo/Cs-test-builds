@@ -1,5 +1,9 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 04:37
+- KM-47: new reload in the same style: the curved magazine rocks in where you can see it, and the handle pull has weight.
+- Pistol: smoother reload, the gun comes up on an arc and the view follows the hands.
+
 ## 31 December 2026, 02:49
 - Carbine: completely new reload. The rifle swings up on an arc, you see the magazine go out and in, and the view moves along.
 
