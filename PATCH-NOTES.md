@@ -1,5 +1,8 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 06:24
+- Carbine and KM-47: the front hand now stays firmly on the gun during every shot.
+
 ## 31 December 2026, 04:51
 - Hunting rifle: it comes up and goes down smoothly while loading, and the view stays with your hands.
 
