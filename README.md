@@ -11,7 +11,8 @@ A milsim extraction shooter with hunting aspects, by ZELO Studios. In developmen
 Windows may warn you, because the launcher is not signed yet: "More info", then "Run anyway".
 
 ## Latest build
-### 31 December 2026, 02:49
-- Carbine: completely new reload. The rifle swings up on an arc, you see the magazine go out and in, and the view moves along.
+### 31 December 2026, 04:37
+- KM-47: new reload in the same style: the curved magazine rocks in where you can see it, and the handle pull has weight.
+- Pistol: smoother reload, the gun comes up on an arc and the view follows the hands.
 
 [All patch notes](PATCH-NOTES.md)
