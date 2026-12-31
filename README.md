@@ -11,10 +11,12 @@ A milsim extraction shooter with hunting aspects, by ZELO Studios. In developmen
 Windows may warn you, because the launcher is not signed yet: "More info", then "Run anyway".
 
 ## Latest build
-### 31 December 2026, 00:08
-- A wounded enemy presses his hand on the wound and keeps it there until it is treated, or until he needs the hand.
-- Hit in the neck, his hands go to his throat while he falls. No more jump into the pose.
-- Hit in both legs, or after losing too much blood, an enemy's legs give out: he goes down and fights on from the ground.
-- Boots and hands no longer sink into the ground when somebody falls.
+### 31 December 2026, 00:44
+- Hands stay on the gun: the left hand no longer slides or jumps along the handguard.
+- Reloads for the carbine, KM-47 and pistol are snappier: quick moves, short still moments, clear clicks.
+- Hunting rifle: it comes up when you work the bolt, so you can see it open and close.
+- Enemies are easier to make out at a distance: less haze over the first 250 metres.
+- Tracers look new: a small burning point with a thin fading tail, and they light up sooner.
+- Red dots and open sights feel alive: the gun sways, lags in turns and settles, while the dot stays on its point.
 
 [All patch notes](PATCH-NOTES.md)
