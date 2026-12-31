@@ -11,7 +11,10 @@ A milsim extraction shooter with hunting aspects, by ZELO Studios. In developmen
 Windows may warn you, because the launcher is not signed yet: "More info", then "Run anyway".
 
 ## Latest build
-### 30 December 2026, 23:14
-- The strongbox is locked now. One guard in the camp carries its key in his pocket.
+### 31 December 2026, 00:08
+- A wounded enemy presses his hand on the wound and keeps it there until it is treated, or until he needs the hand.
+- Hit in the neck, his hands go to his throat while he falls. No more jump into the pose.
+- Hit in both legs, or after losing too much blood, an enemy's legs give out: he goes down and fights on from the ground.
+- Boots and hands no longer sink into the ground when somebody falls.
 
 [All patch notes](PATCH-NOTES.md)
