@@ -1,5 +1,9 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 18:36
+- Looking at the magazine has its own movement now: with the carbine, the KM-47 and the pistol he takes the magazine out, looks at the rounds and pushes it back in.
+- Fixed: the fine lines on top of the pistol's slide flickered.
+
 ## 31 December 2026, 18:04
 - Hold R to look how full your magazine is: full, about half, almost empty. With the hunting rifle you open the bolt and see the rounds. A short tap on R still reloads.
 - Fixed: a loose cartridge hung behind the hunting rifle after changing from another gun.
