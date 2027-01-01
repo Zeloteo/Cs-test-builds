@@ -11,7 +11,9 @@ A milsim extraction shooter with hunting aspects, by ZELO Studios. In developmen
 Windows may warn you, because the launcher is not signed yet: "More info", then "Run anyway".
 
 ## Latest build
-### 31 December 2026, 17:24
-- New icon for the game and the launcher: the stag at night, with helmet and night-vision goggles.
+### 31 December 2026, 17:49
+- Every gun kicks in its own way now: the hunting rifle shoves slowly and hard, the carbine is quick and short, the KM-47 punches back and pulls to the right, the pistol flips up.
+- Key B shows how your gun fires: one bar for single, two for burst, three for full auto. You also see it when you take out an automatic gun.
+- New for the carbine: a burst of three rounds.
 
 [All patch notes](PATCH-NOTES.md)
