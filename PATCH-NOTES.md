@@ -1,5 +1,8 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 17:24
+- New icon for the game and the launcher: the stag at night, with helmet and night-vision goggles.
+
 ## 31 December 2026, 06:24
 - Carbine and KM-47: the front hand now stays firmly on the gun during every shot.
 
