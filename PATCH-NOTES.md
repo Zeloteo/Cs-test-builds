@@ -1,5 +1,9 @@
 # Closed Season: patch notes
 
+## 31 December 2026, 18:04
+- Hold R to look how full your magazine is: full, about half, almost empty. With the hunting rifle you open the bolt and see the rounds. A short tap on R still reloads.
+- Fixed: a loose cartridge hung behind the hunting rifle after changing from another gun.
+
 ## 31 December 2026, 17:49
 - Every gun kicks in its own way now: the hunting rifle shoves slowly and hard, the carbine is quick and short, the KM-47 punches back and pulls to the right, the pistol flips up.
 - Key B shows how your gun fires: one bar for single, two for burst, three for full auto. You also see it when you take out an automatic gun.
